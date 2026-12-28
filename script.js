@@ -56,6 +56,15 @@
       image: 'img/item-top-lace-blouse.png',
       alt: '手繪日系甜酷風黑色蕾絲領結襯衫插畫'
     },
+    {
+      id: 'top-camisole-vest',
+      name: '羅紋小背心',
+      category: 'top',
+      styles: ['gyaru', 'sporty', 'minimalist', 'vintage'],
+      temps: ['hot', 'comfy', 'ignore'],
+      image: 'img/item-top-camisole-vest.png',
+      alt: '手繪日系清爽羅紋細肩帶小背心插畫'
+    },
 
     // 下身／連身 (5 件)
     {
@@ -102,6 +111,15 @@
       temps: ['hot', 'comfy', 'cool', 'cold', 'ignore'],
       image: 'img/item-btm-floral-mermaid.png',
       alt: '手繪日系法式浪漫碎花魚尾長裙插畫'
+    },
+    {
+      id: 'btm-floral-skirt',
+      name: '碎花裙',
+      category: 'bottom',
+      styles: ['date', 'ojousama', 'vintage', 'minimalist'],
+      temps: ['hot', 'comfy', 'cool', 'ignore'],
+      image: 'img/item-btm-floral-skirt.png',
+      alt: '手繪日系法式浪漫碎花長裙插畫'
     },
 
     // 外套 (4 件)
