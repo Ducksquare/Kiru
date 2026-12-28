@@ -105,12 +105,12 @@
     },
     {
       id: 'btm-floral-mermaid',
-      name: '碎花魚尾長裙',
+      name: '連身洋裝',
       category: 'bottom',
       styles: ['date', 'ojousama', 'minimalist'],
       temps: ['hot', 'comfy', 'cool', 'cold', 'ignore'],
       image: 'img/item-btm-floral-mermaid.png',
-      alt: '手繪日系法式浪漫碎花魚尾長裙插畫'
+      alt: '手繪日系法式浪漫洋裝插畫'
     },
     {
       id: 'btm-floral-skirt',
