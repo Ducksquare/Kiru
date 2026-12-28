@@ -105,7 +105,7 @@
     },
     {
       id: 'btm-floral-mermaid',
-      name: '連身洋裝',
+      name: '魚尾裙',
       category: 'bottom',
       styles: ['date', 'ojousama', 'minimalist'],
       temps: ['hot', 'comfy', 'cool', 'cold', 'ignore'],
@@ -114,7 +114,7 @@
     },
     {
       id: 'btm-floral-skirt',
-      name: '碎花裙',
+      name: '連身裙',
       category: 'bottom',
       styles: ['date', 'ojousama', 'vintage', 'minimalist'],
       temps: ['hot', 'comfy', 'cool', 'ignore'],
@@ -190,12 +190,12 @@
     },
     {
       id: 'acc-beret-bag',
-      name: '貝蕾帽與小肩包',
+      name: '貝蕾帽',
       category: 'accessory',
       styles: ['date', 'vintage', 'ojousama', 'minimalist'],
       temps: ['comfy', 'cool', 'cold', 'ignore'],
       image: 'img/item-acc-beret-bag.png',
-      alt: '手繪日系羊毛貝蕾帽與精緻小肩背包組合插畫'
+      alt: '手繪日系羊毛貝蕾帽插畫'
     }
   ];
 
