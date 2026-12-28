@@ -58,7 +58,7 @@
     },
     {
       id: 'top-camisole-vest',
-      name: '羅紋小背心',
+      name: '小背心',
       category: 'top',
       styles: ['gyaru', 'sporty', 'minimalist', 'vintage'],
       temps: ['hot', 'comfy', 'ignore'],
@@ -69,7 +69,7 @@
     // 下身／連身 (5 件)
     {
       id: 'btm-pleated-mini',
-      name: '格紋百褶短裙',
+      name: '短裙',
       category: 'bottom',
       styles: ['ojousama', 'gyaru', 'jirai'],
       temps: ['hot', 'comfy', 'cool', 'ignore'],
